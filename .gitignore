@@ -1,2 +1,4 @@
 uploads
 db.sqlite3
+djangodrive/__pycache__
+drive/__pycache__
